@@ -1,0 +1,31 @@
+{
+  "appName": "Study Hub 2.0",
+  "shortName": "Study Hub 2.0",
+  "version": "2.0.0",
+  "description": "Offline-ready CAIE revision and mock exam Progressive Web App featuring syllabus tracking, past-paper pattern drills, voice lessons, timed quizzes, mock exams, lab formulas, crosswords, SM-2 spaced repetition notes, and printable mark schemes.",
+  "board": "CAIE (Cambridge Assessment International Education)",
+  "stages": [
+    "Nursery & KG",
+    "Classes 1\u20137",
+    "O-Level / IGCSE",
+    "AS & A-Level"
+  ],
+  "stats": {
+    "stages": 4,
+    "subjects": 37,
+    "topics": 279,
+    "questions": 1116
+  },
+  "pwa": {
+    "manifestFile": "./manifest.json",
+    "serviceWorkerFile": "./sw.js",
+    "startUrl": "./",
+    "scope": "./",
+    "display": "standalone"
+  },
+  "hosting": {
+    "platform": "GitHub Pages",
+    "deployment": "GitHub Actions (.github/workflows/pages.yml)",
+    "branch": "main"
+  }
+}

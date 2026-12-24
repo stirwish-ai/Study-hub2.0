@@ -1,0 +1,34 @@
+{
+  "id": "./",
+  "name": "Study Hub 2.0",
+  "short_name": "Study Hub 2.0",
+  "description": "Offline-ready CAIE revision and mock exam Progressive Web App featuring syllabus tracking, past-paper pattern drills, voice lessons, timed quizzes, mock exams, lab formulas, crosswords, SM-2 notes, and printable mark schemes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#0b0d10",
+  "theme_color": "#0b0d10",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
